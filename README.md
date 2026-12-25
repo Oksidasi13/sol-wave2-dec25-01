@@ -1,0 +1,5 @@
+# Breadth-Scaled Trend Basket
+
+[![make.fun](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9) [![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/Oksidasi13/sol-wave2-dec25-01/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9) [![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-e74995a9/Oksidasi13/sol-wave2-dec25-01/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-e74995a9)
+
+Deterministic paper-trading bot for the `solana-bars-1h` template. It starts from a diversified starter basket, then at each 12-bar rebalance market breadth — how many symbols close above their 24-bar EMA — sets total exposure, from a 9% scout basket up to 90%. Eligible symbols are weighted inversely to their volatility, and an 8% trailing stop plus a drawdown brake guard against whipsaw and slides. Run it with `node main.ts`; it speaks the bars-replay protocol on stdin/stdout through the vendored SDK in `vendor/`.
